@@ -1,6 +1,14 @@
+N_MAX = 15
+
+
 def read_array():
     arr = list()
     n = int(input("Enter number of elements: "))
+
+    if n > N_MAX:
+        print("Error: too many elements (max 15).")
+        exit()
+
     print("Enter elements:")
     i = 0
     while (i < n):
